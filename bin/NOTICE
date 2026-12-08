@@ -1,0 +1,14 @@
+arecord / aplay
+
+Unmodified binaries from the Debian package alsa-utils 1.2.8-1 (arm64, bookworm):
+  https://deb.debian.org/debian/pool/main/a/alsa-utils/alsa-utils_1.2.8-1_arm64.deb
+
+alsa-utils is Copyright (c) the ALSA project and contributors,
+licensed under the GNU General Public License, version 2 or later.
+
+Corresponding source code:
+  https://deb.debian.org/debian/pool/main/a/alsa-utils/alsa-utils_1.2.8.orig.tar.bz2
+  https://deb.debian.org/debian/pool/main/a/alsa-utils/alsa-utils_1.2.8-1.debian.tar.xz
+  Upstream: https://github.com/alsa-project/alsa-utils
+
+Runtime requirements: libasound.so.2 and glibc >= 2.34 (both present on ROCKNIX).
